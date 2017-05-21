@@ -1,3 +1,4 @@
+# Global Params Documentation
 To use this [IWizard](http://msdn.microsoft.com/en-us/library/microsoft.visualstudio.templatewizard.iwizard(v=vs.100).aspx) implementation follow these steps:
 1. Ensure that this assembly is deployed to the GAC on any system that will use the template
 1. Modify all of the .vstemplate files in the template to include the WizardExtension element below

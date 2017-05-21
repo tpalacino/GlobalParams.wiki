@@ -46,4 +46,4 @@ To define a user interface and leverage the global parameters follow these steps
 [How to: Use Wizards with Project Templates](http://msdn.microsoft.com/en-us/library/ms185301(v=vs.100).aspx)  
 [How to: Create Multi-Project Templates](http://msdn.microsoft.com/en-us/library/ms185308(v=vs.100).aspx)  
 [Template Parameters](http://msdn.microsoft.com/en-us/library/eehb4faa(v=vs.100).aspx)  
-[Global Parameters - Complete List](#)
+[Global Parameters - Complete List](https://github.com/tpalacino/GlobalParams/wiki/Global-Parameters---Complete-List)
